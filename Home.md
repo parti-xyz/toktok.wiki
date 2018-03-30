@@ -18,4 +18,7 @@ https://github.com/plataformatec/devise devise gem이라는 라이브러리로 �
 * committees : 위원회
 * congressmen : 국회의원
 * matchs : 매칭정보
+* attachments : 업로드 파일
+* participations : 참여자 정보
+* comments : 댓글
 * redactor2_assets : https://github.com/osulyanov/redactor2_rails redactor2라는 에디터와 rails를 이어주는 라이브러리에서 관리하는 테이블
